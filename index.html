@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classic Time — Relojoaria &amp; Curadoria</title>
+  <meta name="description" content="Compre e venda relógios de luxo com curadoria, autenticação e garantia. Peças selecionadas de Rolex, Omega, Cartier, TAG Heuer, Seiko e mais.">
+  <meta property="og:title" content="Classic Time — Relojoaria &amp; Curadoria">
+  <meta property="og:description" content="O tempo, em sua forma mais clássica. Compre e venda relógios com autenticidade garantida.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#080807">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/art.js" defer></script>
+  <script src="js/store.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- ============ HEADER ============ -->
+  <div class="announcement" id="announcement">Curadoria, autenticação e envio segurado para todo o Brasil — 12x sem juros</div>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Classic Time — início">
+        <img class="brand-logo" src="assets/logo.png" alt="" width="100" height="68">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span>
+          <span class="brand-name">Classic Time</span>
+          <span class="brand-sub">Relojoaria &amp; Curadoria</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#colecao">Coleção</a>
+        <a href="#vender">Vender seu relógio</a>
+        <a href="#curadoria">Curadoria</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-trigger" type="button" aria-label="Buscar na coleção">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        </button>
+        <button class="icon-btn" id="cart-trigger" type="button" aria-label="Abrir sacola">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8.5h13l-1 11.5h-11l-1-11.5Z"/><path d="M9 8.5V6.8a3 3 0 0 1 6 0v1.7"/></svg>
+          <span class="cart-count" id="cart-count" hidden>0</span>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-trigger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Menu móvel">
+      <a href="#colecao">Coleção</a>
+      <a href="#vender">Vender seu relógio</a>
+      <a href="#curadoria">Curadoria</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn--gold btn--sm" href="admin.html">Painel administrativo</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Relojoaria de curadoria · desde 1987</p>
+          <h1 class="hero-title">O tempo, em sua forma <em>mais clássica</em>.</h1>
+          <p class="hero-lead">Relógios selecionados um a um, autenticados por especialistas e prontos para acompanhar a sua história. Compre, venda e troque com a tranquilidade de quem entende de horologia.</p>
+          <div class="hero-actions">
+            <a class="btn btn--gold" href="#colecao">
+              Explorar a coleção
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#vender">Vender meu relógio</a>
+          </div>
+          <ul class="hero-trust">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4 4L19 7"/></svg>Peças autenticadas</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4 4L19 7"/></svg>Garantia de 2 anos</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4 4L19 7"/></svg>Envio segurado</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <span class="hero-side-label" aria-hidden="true">Est. 1987 — São Paulo</span>
+          <div class="hero-ring" aria-hidden="true"></div>
+          <span class="hero-word" aria-hidden="true">1987</span>
+          <div class="hero-stage" id="hero-stage" aria-hidden="true"></div>
+          <div class="hero-chip hero-chip--verify">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.2c0 4.4 2.9 7.6 7 9.8 4.1-2.2 7-5.4 7-9.8V6l-7-3Z"/><path d="m8.8 12 2.1 2.1 4.3-4.3"/></svg>
+            Autenticidade verificada
+          </div>
+          <button class="hero-chip hero-chip--piece" id="hero-feature" type="button">
+            <span class="chip-label">Destaque da coleção</span>
+            <strong id="hero-piece-name">Submariner Date</strong>
+            <span class="chip-price"><span id="hero-piece-price">R$ 68.900</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARCAS ============ -->
+    <div class="brands">
+      <div class="container brands-inner">
+        <p class="brands-label">Marcas que passam pela nossa curadoria</p>
+        <ul class="brands-list">
+          <li>ROLEX</li>
+          <li>OMEGA</li>
+          <li>CARTIER</li>
+          <li>TAG HEUER</li>
+          <li>SEIKO</li>
+          <li>TUDOR</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ COLEÇÃO ============ -->
+    <section class="section collection" id="colecao">
+      <div class="container">
+        <div class="collection-head">
+          <div class="reveal">
+            <p class="eyebrow">A coleção</p>
+            <h2 class="section-title">Peças que atravessam <em>gerações</em>.</h2>
+            <p class="section-lead">Cada relógio é inspecionado, revisado e fotografado pela nossa equipe. O que você vê é exatamente o que chega até você.</p>
+          </div>
+          <div class="collection-tools reveal">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+              <input type="search" id="product-search" placeholder="Buscar por marca, modelo ou referência" aria-label="Buscar na coleção">
+            </div>
+          </div>
+        </div>
+
+        <div class="filters-row">
+          <div class="filter-chips" id="filter-chips" role="group" aria-label="Filtrar por categoria"></div>
+          <span class="results-count" id="results-count"></span>
+        </div>
+
+        <div class="products-grid" id="products-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ VENDA ============ -->
+    <section class="section" id="vender">
+      <div class="container">
+        <div class="sell-panel reveal">
+          <div class="sell-copy">
+            <p class="eyebrow">Compramos seu relógio</p>
+            <h2 class="section-title">Seu relógio pode valer mais do que imagina.</h2>
+            <ol class="sell-steps">
+              <li>
+                <span class="sell-step-num">01</span>
+                <div><strong>Conte sobre a peça</strong><span>Preencha os dados do seu relógio. Leva menos de dois minutos.</span></div>
+              </li>
+              <li>
+                <span class="sell-step-num">02</span>
+                <div><strong>Avaliação especializada</strong><span>Nossos relojoeiros verificam procedência, estado e mercado.</span></div>
+              </li>
+              <li>
+                <span class="sell-step-num">03</span>
+                <div><strong>Proposta e pagamento seguro</strong><span>Você recebe uma oferta justa e o pagamento em até 48 horas.</span></div>
+              </li>
+            </ol>
+          </div>
+
+          <form class="sell-form" id="sell-form">
+            <h3 class="sell-form-title">Solicitar avaliação</h3>
+            <p class="sell-form-note">Sem compromisso. Resposta em até um dia útil.</p>
+            <div class="field-row">
+              <div class="field">
+                <label for="sell-name">Seu nome</label>
+                <input id="sell-name" name="name" type="text" placeholder="Nome completo" required>
+              </div>
+              <div class="field">
+                <label for="sell-contact">E-mail ou WhatsApp</label>
+                <input id="sell-contact" name="contact" type="text" placeholder="(11) 99999-0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="sell-brand">Marca</label>
+              <input id="sell-brand" name="brand" type="text" placeholder="Rolex, Omega, Cartier..." required>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="sell-model">Modelo</label>
+                <input id="sell-model" name="model" type="text" placeholder="Submariner Date" required>
+              </div>
+              <div class="field">
+                <label for="sell-year">Ano aproximado</label>
+                <input id="sell-year" name="year" type="text" placeholder="2020" inputmode="numeric">
+              </div>
+            </div>
+            <div class="field">
+              <label for="sell-notes">Detalhes da peça</label>
+              <textarea id="sell-notes" name="notes" placeholder="Acessórios, revisões, estado de conservação..."></textarea>
+            </div>
+            <button class="btn btn--gold" type="submit">Solicitar avaliação</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CURADORIA / DIFERENCIAIS ============ -->
+    <section class="section" id="curadoria" style="padding-top:0">
+      <div class="container">
+        <div class="reveal" style="margin-bottom:34px">
+          <p class="eyebrow">Por que Classic Time</p>
+          <h2 class="section-title">Confiança em cada <em>detalhe</em>.</h2>
+        </div>
+        <div class="trust-grid">
+          <article class="trust-card reveal">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.2c0 4.4 2.9 7.6 7 9.8 4.1-2.2 7-5.4 7-9.8V6l-7-3Z"/><path d="m8.8 12 2.1 2.1 4.3-4.3"/></svg>
+            </span>
+            <h3>Autenticidade garantida</h3>
+            <p>Cada peça passa por uma inspeção de 27 pontos, com verificação de série, movimento e procedência antes de entrar na coleção.</p>
+          </article>
+          <article class="trust-card reveal">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5.2"/><path d="M12 9.2V12l1.9 1.3"/><path d="M9.3 2h5.4M9.3 22h5.4"/><path d="M9.5 6.6 8.2 2.4M14.5 6.6l1.3-4.2"/><path d="M9.5 17.4 8.2 21.6M14.5 17.4l1.3 4.2"/></svg>
+            </span>
+            <h3>Revisão e garantia real</h3>
+            <p>Relojoaria própria, peças revisadas por especialistas e 24 meses de garantia. Se algo não estiver certo, resolvemos.</p>
+          </article>
+          <article class="trust-card reveal">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v11H9.5L5 20v-3.5H4v-11Z"/><path d="M8 9.5h8M8 12.5h5"/></svg>
+            </span>
+            <h3>Concierge pessoal</h3>
+            <p>Um especialista acompanha você do primeiro contato à entrega — por WhatsApp, telefone ou videochamada, no seu tempo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CITAÇÃO ============ -->
+    <section class="quote-section">
+      <div class="container reveal">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote>A Classic Time transformou a forma como compro relógios. Curadoria impecável e um atendimento que lembra o de uma casa relojoeira antiga.</blockquote>
+        <p class="quote-author">Ricardo Menezes <span>Colecionador · cliente desde 2016</span></p>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-panel reveal">
+          <div>
+            <h2 class="newsletter-title">Novas peças, antes de todo mundo.</h2>
+            <p>Uma curadoria por mês, direto no seu e-mail. Sem excesso, sem ruído.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Seu melhor e-mail" aria-label="Seu e-mail" required>
+            <button class="btn btn--gold" type="submit">Inscrever</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="site-footer" id="contato">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#topo" aria-label="Classic Time — início">
+            <img class="brand-logo" src="assets/logo.png" alt="" width="100" height="68">
+            <span class="brand-divider" aria-hidden="true"></span>
+            <span>
+              <span class="brand-name">Classic Time</span>
+              <span class="brand-sub">Relojoaria &amp; Curadoria</span>
+            </span>
+          </a>
+          <p>O tempo, em sua forma mais clássica. Compramos, vendemos e cuidamos de relógios que merecem atravessar gerações.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-2.9h-2.8V9.3c0-.8.2-1.4 1.4-1.4h1.5V5.3c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.1H8v2.9h2.5v7h3Z"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.1-4.6s-.3-.6-.3-1.4c0-1.3.8-2.3 1.7-2.3.8 0 1.2.6 1.2 1.4 0 .8-.5 2-.8 3.2-.2 1 .5 1.7 1.4 1.7 1.7 0 3-1.8 3-4.4 0-2.3-1.6-3.9-4-3.9-2.7 0-4.3 2-4.3 4.1 0 .8.3 1.7.7 2.1.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.2-.6-2-2.4-2-3.9 0-3.2 2.3-6.1 6.6-6.1 3.5 0 6.2 2.5 6.2 5.8 0 3.5-2.2 6.3-5.2 6.3-1 0-2-.5-2.3-1.1l-.6 2.4c-.2.9-.8 1.9-1.2 2.6A10 10 0 1 0 12 2Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Coleção</h4>
+          <a href="#colecao">Todos os relógios</a>
+          <a href="#colecao">Clássicos</a>
+          <a href="#colecao">Cronógrafos</a>
+          <a href="#colecao">Mergulho</a>
+          <a href="#colecao">Vestir</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Institucional</h4>
+          <a href="#curadoria">Nossa curadoria</a>
+          <a href="#vender">Vender seu relógio</a>
+          <a href="#contato">Fale com o concierge</a>
+          <a href="admin.html">Painel administrativo</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Atendimento</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              <span>concierge@classictime.com.br</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 3.5h3l1.5 4-2 1.6a13 13 0 0 0 5.4 5.4l1.6-2 4 1.5v3c0 1-.8 1.8-1.8 1.7C10.9 18.2 5.8 13.1 5.3 5.3 5.2 4.3 6 3.5 7 3.5Z"/></svg>
+              <span>+55 11 99999-1987</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Rua Oscar Freire, 1200 — Jardins, São Paulo</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+              <span>Seg a sáb · 10h às 19h</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Classic Time. Todos os direitos reservados.</span>
+        <div class="footer-legal">
+          <a href="#">Privacidade</a>
+          <a href="#">Termos de uso</a>
+          <a href="#">Trocas e devoluções</a>
+        </div>
+        <a class="admin-link" href="admin.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/></svg>
+          Área administrativa
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ SACOLA ============ -->
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Sacola de compras" aria-hidden="true">
+    <div class="cart-head">
+      <div>
+        <p class="eyebrow">Sua seleção</p>
+        <h2>Sacola <span class="cart-head-count" id="cart-head-count">0</span></h2>
+      </div>
+      <button class="drawer-close" id="cart-close" type="button" aria-label="Fechar sacola">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-foot">
+      <div class="cart-line"><span>Subtotal</span><span id="cart-subtotal">R$ 0</span></div>
+      <div class="cart-line"><span>Frete</span><span>Grátis e segurado</span></div>
+      <div class="cart-total"><span>Total</span><strong id="cart-total">R$ 0</strong></div>
+      <button class="btn btn--gold btn--block" id="checkout-btn" type="button">Finalizar compra</button>
+      <p class="cart-secure">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/></svg>
+        Pagamento seguro · Ambiente criptografado
+      </p>
+    </div>
+  </aside>
+
+  <!-- ============ MODAL DO PRODUTO ============ -->
+  <dialog class="modal modal--product" id="product-modal" aria-labelledby="pm-name">
+    <button class="modal-close" type="button" data-close-dialog aria-label="Fechar detalhes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="pm-grid">
+      <div class="pm-visual" id="pm-visual"></div>
+      <div class="pm-info">
+        <p class="pm-brand" id="pm-brand"></p>
+        <h2 class="pm-name" id="pm-name"></h2>
+        <p class="pm-ref" id="pm-ref"></p>
+        <p class="pm-desc" id="pm-desc"></p>
+        <div class="pm-specs" id="pm-specs"></div>
+        <div class="pm-buy">
+          <p class="pm-price" id="pm-price"></p>
+          <p class="pm-stock" id="pm-stock"></p>
+        </div>
+        <div class="pm-purchase">
+          <div class="qty">
+            <button type="button" id="pm-minus" aria-label="Diminuir quantidade">−</button>
+            <span id="pm-qty">1</span>
+            <button type="button" id="pm-plus" aria-label="Aumentar quantidade">+</button>
+          </div>
+          <button class="btn btn--gold" id="pm-add" type="button">Adicionar à sacola</button>
+        </div>
+        <p class="pm-note">Envio segurado · Autenticidade garantida · 12x sem juros · 24 meses de garantia</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ CHECKOUT ============ -->
+  <dialog class="modal modal--checkout" id="checkout-modal" aria-labelledby="checkout-title">
+    <button class="modal-close" type="button" data-close-dialog aria-label="Fechar checkout">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="checkout-body">
+      <p class="eyebrow">Checkout</p>
+      <h2 id="checkout-title">Finalizar pedido</h2>
+      <p class="checkout-lead">Preencha os dados de entrega. Esta é uma demonstração — nenhum pagamento real será processado.</p>
+      <form id="checkout-form">
+        <div class="field">
+          <label for="co-name">Nome completo</label>
+          <input id="co-name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="co-email">E-mail</label>
+            <input id="co-email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="co-phone">WhatsApp</label>
+            <input id="co-phone" type="tel" placeholder="(11) 99999-0000" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="co-address">Endereço completo</label>
+          <input id="co-address" type="text" placeholder="Rua, número, bairro, cidade — UF" required>
+        </div>
+        <div class="field">
+          <label for="co-payment">Forma de pagamento</label>
+          <select id="co-payment">
+            <option>Cartão de crédito — 12x sem juros</option>
+            <option>Pix — 5% de desconto</option>
+            <option>Boleto bancário</option>
+          </select>
+        </div>
+        <div class="checkout-summary">
+          <div class="cart-line"><span>Itens</span><span id="co-items">0</span></div>
+          <div class="cart-line"><span>Frete</span><span>Grátis e segurado</span></div>
+          <div class="cart-total"><span>Total</span><strong id="co-total">R$ 0</strong></div>
+        </div>
+        <button class="btn btn--gold btn--block" type="submit">Confirmar pedido</button>
+        <p class="form-note" style="text-align:center">Ambiente de demonstração · Nenhum dado é enviado a servidores.</p>
+      </form>
+    </div>
+  </dialog>
+
+  <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
+
